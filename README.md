@@ -29,9 +29,9 @@ and building real-world applications.
 
 ### 📫 Connect With Me
 
-- LinkedIn: YOUR_LINKEDIN_URL
+- LinkedIn: https://www.linkedin.com/in/vijay-pala-8946303b0/
 - Portfolio: YOUR_PORTFOLIO_URL
-- Email: YOUR_EMAIL
+- Email: vijaypala5532@gmail.com
 
 ---
 ⭐ Always learning, building and improving!
